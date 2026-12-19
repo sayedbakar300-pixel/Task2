@@ -1,0 +1,186 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Share Tech", sans-serif;
+}
+#container{
+    background-color:rgba(250, 235, 215, 0.589);
+    margin: auto;
+    width: 70%;
+    aspect-ratio: 0.5/2;
+    padding: 2%;
+    overflow: hidden;
+    height: 125rem;
+}
+.boxs1{
+    background-color:rgb(253, 253, 253);
+    width: 100%;
+    aspect-ratio: 2/1;
+    height: 250px;
+    margin:2% auto;
+    border-radius: 10px;
+}
+.boxs2{
+    background-color:rgb(253, 253, 253);
+    width: 100%;
+    aspect-ratio: 2/1;
+    height: 280px;
+    margin:1% auto;
+    border-radius: 10px;
+}
+.boxs3{
+    background-color:rgb(253, 253, 253);
+    width: 100%;
+    aspect-ratio: 2/1;
+    height: 300px;
+    margin:1% auto;
+    border-radius: 10px;
+}
+.boxs4{
+    background-color:rgb(253, 253, 253);
+    width: 100%;
+    aspect-ratio: 2/1;
+    height: 250px;
+    margin:1% auto;
+    border-radius: 10px;
+    padding-top: 2%;
+}
+.boxs5{
+    background-color:rgb(253, 253, 253);
+    width: 100%;
+    aspect-ratio: 2/1;
+    height: 550px;
+    margin:1% auto;
+    border-radius: 10px;
+    padding-top: 2%;
+}
+.add{
+    padding-bottom: 2%;
+    color: rgb(18, 16, 100);
+}
+.card1{
+    height: 60px;
+    background-color:rgb(10, 9, 85);
+    margin:2% ;
+    width: 95%;
+}
+.card2{
+    height: 150px;
+    background-color:var(--a1);
+    margin:2% ;
+    width: 95%;
+}
+.card3{
+    height: 150px;
+    background-color:rgba(250, 235, 215, 0.589);
+    margin:auto;
+    margin-top: 2%;
+    width: 80%;
+}
+:root{
+    --a1: #e67e22;
+    --a2: #7f8c8d;
+    --b1: 20PX;
+}
+.tex{
+    color: var(--a1);
+    font-size: var(--b1);
+    font-weight: bold;
+}
+.box1 h2{
+    text-align: center;
+    font-size: 40px;
+    color: var(--a1);
+    padding-top: 7%;
+}
+.box1 p{
+    text-align: center;
+    font-size: 17px;
+    padding-top: 4%;
+    color: var(--a2);
+}
+.boxs2 h2{
+    font-size: 35px;
+    padding: 3% 2%;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(18, 16, 100);
+}
+.boxs2 p{
+    padding-left: 2%;
+    line-height: 48px;
+    color: var(--a1);
+}
+.boxs2 p i{
+    color: var(--a2);
+}
+.boxs2 p del{
+    color: var(--a2);
+}
+.boxs2 p span{
+    color: rgb(18, 163, 18);
+    font-weight: bold;
+    font-size: 22px;
+}
+.boxs3 p{
+    padding-left: 2%;
+    padding-top: 2%;
+    font-weight: bold;
+    line-height: 48px;
+    height: 50px;
+    font-size: 20px;
+}
+.card1 h2{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color: aliceblue;
+}
+.tex2{
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    color: var(--a1);
+    letter-spacing: 6px;
+    font-family: 'Courier New', Courier, monospace;
+    padding-top: 4%;
+}
+.tex3{
+    font-size: 24px;
+    letter-spacing: 2px;
+    padding-top: 2%;
+}
+.add2{
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    font-weight:bold;
+    text-shadow: 2px 1px 2px  rgb(253, 253, 253);
+    margin-bottom: 5%;
+}
+.add3{
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
+.boxs5 h2{
+    padding-top: 3%;
+    color: rgb(18, 16, 100);
+}
+.tex5{
+    font-size: 20px;
+    padding-top: 3%;
+}
+.tex6{
+    text-align: center;
+    padding-top: 2%;
+    font-size: 25px;
+}
+.tex7{
+    text-align: center;
+    padding-top: 7%;
+    font-size: 17px;
+    color: var(--a1);
+    font-weight: bold;
+
+}
